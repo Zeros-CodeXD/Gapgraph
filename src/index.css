@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #fafaf8;
+    color: #14181f;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  button:focus-visible,
+  [role='button']:focus-visible,
+  input:focus-visible {
+    outline: 2px solid #14181f;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: #dfe3e8;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #14181f;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #14181f;
+}
+
+input[type='range'].studio-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #14181f;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #14181f;
+}
